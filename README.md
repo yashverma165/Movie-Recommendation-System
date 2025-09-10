@@ -1,4 +1,4 @@
-# Movie-Recommendation-System
+
 # Movie Recommender System
 
 A simple movie recommender web app built with Streamlit.  
